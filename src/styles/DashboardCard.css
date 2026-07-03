@@ -1,0 +1,75 @@
+/* ===== DASHBOARD CARD ===== */
+
+.dashboard-card {
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,.05);
+
+  transition: all .25s ease;
+
+}
+
+.dashboard-card:hover{
+
+  transform: translateY(-5px);
+
+  box-shadow:0 14px 28px rgba(0,0,0,.08);
+
+}
+
+.card-header{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+}
+
+.card-icon{
+
+  font-size:22px;
+
+}
+
+.card-title{
+
+  font-size:13px;
+
+  text-transform:uppercase;
+
+  letter-spacing:.5px;
+
+  color:#9ca3af;
+
+  font-weight:600;
+
+}
+
+.card-value{
+
+  margin-top:18px;
+
+  margin-bottom:6px;
+
+  font-size:38px;
+
+  font-weight:700;
+
+}
+
+.card-subtitle{
+
+  color:#6b7280;
+
+  font-size:13px;
+
+}

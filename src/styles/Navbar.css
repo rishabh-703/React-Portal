@@ -1,0 +1,30 @@
+.navbar{
+    background:white;
+    padding:18px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.navbar-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.navbar input{
+    width:250px;
+    padding:10px 15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.profile{
+    background:#2563eb;
+    color:white;
+    padding:10px 16px;
+    border-radius:8px;
+    font-weight:bold;
+}

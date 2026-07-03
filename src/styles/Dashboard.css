@@ -1,0 +1,58 @@
+/* ===== DASHBOARD LAYOUT ===== */
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.content {
+  flex: 1;
+  padding: 32px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* ===== PAGE HEADER ===== */
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.page-title h1 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.page-title p {
+  color: #6b7280;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+/* ===== GENERATE BUTTON ===== */
+
+.generate-btn {
+  background: #5b5ceb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+
+  transition: 0.25s ease;
+
+  box-shadow: 0 8px 20px rgba(91, 92, 235, 0.25);
+}
+
+.generate-btn:hover {
+  transform: translateY(-2px);
+  background: #4b4ce0;
+}
+
